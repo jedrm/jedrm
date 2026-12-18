@@ -1,6 +1,6 @@
 # Hi, I'm Jed 👋
 
-Software Engineer at **Bloomberg** on the Technology Infrastructure team. I build and ship the deployment tooling that gets products into production reliably.
+Software Engineer at **Bloomberg** on the Deployment Integrations team. I build and ship the deployment tooling that gets products into production reliably.
 
 ### 🔭 Right now
 - ⚙️ Working on deployment infrastructure at Bloomberg (Go, Docker)
