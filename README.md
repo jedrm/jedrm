@@ -1,21 +1,20 @@
-### Hi there 👋
+# Hi, I'm Jed 👋
 
-- 😄 My name is Jed Rendo Magracia.
-- 🔭 I’m currently working on [jedrm/MediaGrapher](https://github.com/jedrm/MediaGrapher).
-- 🌱 I’m currently learning Rust and DevOps.
-- 📫 You can reach me via email at: [jedmagracia@gmail.com](mailto:jedmagracia@gmail.com).
+Software Engineer at **Bloomberg** on the Technology Infrastructure team. I build and ship the deployment tooling that gets products into production reliably.
 
-<!--
-**jedrm/jedrm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔭 Right now
+- ⚙️ Working on deployment infrastructure at Bloomberg (Go, Docker)
 
-Here are some ideas to get you started:
+### 🛠 Tech I use
+**Go** · **Docker** · C++ · Python · Linux · CI/CD · React · Django · PostgreSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured projects
+| Project | What it does | Stack |
+|---|---|---|
+| [MediaGrapher](https://github.com/jedrm/MediaGrapher) | Turns images and video into Matplotlib line art via edge detection + Bezier tracing | Python, OpenCV, Potrace |
+| [FAIED](https://github.com/jedrm/FAIED) | Recognizes your face and mood, then recommends music to match | Python, Flask, Computer Vision |
+| [Donut PCs](https://github.com/brandonlam4237/Donut-PCs) | Full-stack PC-building storefront | React, Django, PostgreSQL |
+| [Overhead Imagery GANs](https://github.com/jedrm/Overhead-Imagery-Hackathon) | Generates post-disaster satellite imagery by damage level | Python, GANs |
+
+### 📫 Reach me
+[LinkedIn](https://www.linkedin.com/in/jedrm/)
